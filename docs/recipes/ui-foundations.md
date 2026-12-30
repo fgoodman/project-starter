@@ -1,6 +1,6 @@
 # UI foundations
 
-The small pieces that make an app feel native, and that all three projects ended up building. Add them as they're needed. The UI standards in `CLAUDE.md` say how they should behave.
+The small pieces that make an app feel native, and that all three projects ended up building. Add them as they're needed. The UI standards in `GEMINI.md` say how they should behave.
 
 **Use it when** the app has real UI beyond a page or two.
 

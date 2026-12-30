@@ -1,6 +1,6 @@
 # Visual tests
 
-Playwright goes through every page state, at phone and desktop sizes, and compares each one with its approved image. A failure shows exactly which states changed. `CLAUDE.md` says how to use the results when showing a visual change.
+Playwright goes through every page state, at phone and desktop sizes, and compares each one with its approved image. A failure shows exactly which states changed. `GEMINI.md` says how to use the results when showing a visual change.
 
 **Use it when** the project has pages. Every project should have this, so add it with the first real page.
 

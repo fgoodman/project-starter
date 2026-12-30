@@ -64,7 +64,7 @@ The starter stays general, so features that only some projects need are written 
 
 ## Documentation
 
-`CLAUDE.md` says how to work on the project. `README.md` documents the project itself. Keep project details in the README, and update it in the same change as the thing it describes.
+`GEMINI.md` says how to work on the project. `README.md` documents the project itself. Keep project details in the README, and update it in the same change as the thing it describes.
 
 When a project is created from this starter, replace this README with one for the project. Write it in plain language, and include only the sections that apply, in this order:
 
